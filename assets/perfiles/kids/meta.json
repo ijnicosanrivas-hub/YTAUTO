@@ -1,0 +1,101 @@
+{
+ "editor": {
+  "anchor_x": 0.517,
+  "w": 186,
+  "h": 185,
+  "bust": true,
+  "face": [
+   0.56,
+   0.4,
+   0.56
+  ]
+ },
+ "scriptwriter": {
+  "anchor_x": 0.408,
+  "w": 175,
+  "h": 141,
+  "bust": true,
+  "face": [
+   0.5,
+   0.5,
+   0.8
+  ]
+ },
+ "director": {
+  "anchor_x": 0.392,
+  "w": 225,
+  "h": 168,
+  "bust": true,
+  "face": [
+   0.57,
+   0.4,
+   0.52
+  ]
+ },
+ "voice": {
+  "anchor_x": 0.449,
+  "w": 183,
+  "h": 171,
+  "bust": true,
+  "face": [
+   0.5,
+   0.44,
+   0.56
+  ]
+ },
+ "reviewer": {
+  "anchor_x": 0.655,
+  "w": 165,
+  "h": 172,
+  "bust": true,
+  "face": [
+   0.5,
+   0.38,
+   0.7
+  ]
+ },
+ "sound": {
+  "anchor_x": 0.507,
+  "w": 171,
+  "h": 198,
+  "bust": true,
+  "face": [
+   0.52,
+   0.42,
+   0.62
+  ]
+ },
+ "chief": {
+  "anchor_x": 0.413,
+  "w": 202,
+  "h": 207,
+  "bust": true,
+  "face": [
+   0.48,
+   0.47,
+   0.72
+  ]
+ },
+ "resources": {
+  "anchor_x": 0.461,
+  "w": 177,
+  "h": 186,
+  "bust": true,
+  "face": [
+   0.47,
+   0.43,
+   0.74
+  ]
+ },
+ "publisher": {
+  "anchor_x": 0.636,
+  "w": 137,
+  "h": 146,
+  "bust": true,
+  "face": [
+   0.5,
+   0.5,
+   0.76
+  ]
+ }
+}

@@ -60,7 +60,13 @@ def read_figures(theme: str) -> dict[str, Any]:
     for name in AGENT_NAMES:
         if (folder / f"{name}.png").is_file():
             m = meta.get(name) or {}
-            out[name] = {"anchor_x": float(m.get("anchor_x", 0.5)), "w": int(m.get("w", 200)), "h": int(m.get("h", 260))}
+            item: dict[str, Any] = {"anchor_x": float(m.get("anchor_x", 0.5)), "w": int(m.get("w", 200)), "h": int(m.get("h", 260))}
+            face = m.get("face")  # [x, y, ancho] de la cabeza, en fracciones de la imagen: centra la cara del avatar
+            if isinstance(face, list) and len(face) == 3 and all(isinstance(v, (int, float)) and 0 < v <= 1 for v in face):
+                item["face"] = [float(v) for v in face]
+            if m.get("bust"):
+                item["bust"] = True  # recorte de medio cuerpo (la base de la imagen se desvanece)
+            out[name] = item
     return out
 
 

@@ -352,6 +352,7 @@ export default function ProductionRoom() {
   const live = useLive((st) => st.agents);
   const connected = useLive((st) => st.connected);
   const theme = useLive((st) => st.theme);
+  const { data: figures } = useApi<Record<string, FigureMeta>>(`/api/profiles/${theme.id}/figures`);
   const hub = hasWorld(theme.id);
   const manual = useRef(false);
   const [selected, setSelected] = useState<string | null>(() => {
@@ -406,7 +407,7 @@ export default function ProductionRoom() {
         </div>
         {hub && sel && (
           <AgentPanel agent={sel} persona={personaFor(theme, sel.name)} station={stationFor(theme.id, sel.name)} phases={data?.pipeline ?? []} actions={actions}
-            face={<Face theme={theme.id} agent={sel.name} persona={personaFor(theme, sel.name)} size={58} image={theme.id === "gotham"} />}
+            face={<Face theme={theme.id} agent={sel.name} persona={personaFor(theme, sel.name)} size={58} image={theme.id === "gotham" || !!figures?.[sel.name]} />}
             quote={quoteFor(theme, sel)} onClose={() => select(null)} onOverview={() => select(null)} />
         )}
         <div className="room-legend">

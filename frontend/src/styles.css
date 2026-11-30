@@ -234,6 +234,7 @@ html[data-profile="kids"] .face { border-radius: 50%; border-width: 3px; }
 html[data-profile="deportes"] .face { border-radius: 8px; }
 .face svg { position: absolute; inset: 0; }
 .face img { position: absolute; left: 50%; top: 0; width: 190%; transform: translateX(-50%); object-fit: contain; pointer-events: none; }
+.face img.fit { transform: none; max-width: none; height: auto; }
 .face-glyph { line-height: 1; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.5)); }
 
 /* ------------------------------------------------------------------ selector de canal */

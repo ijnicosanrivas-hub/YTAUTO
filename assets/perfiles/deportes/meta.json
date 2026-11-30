@@ -1,0 +1,53 @@
+{
+ "sound": {
+  "anchor_x": 0.495,
+  "w": 116,
+  "h": 238
+ },
+ "resources": {
+  "anchor_x": 0.483,
+  "w": 121,
+  "h": 223
+ },
+ "director": {
+  "anchor_x": 0.546,
+  "w": 107,
+  "h": 228
+ },
+ "scriptwriter": {
+  "anchor_x": 0.258,
+  "w": 110,
+  "h": 233
+ },
+ "chief": {
+  "anchor_x": 0.439,
+  "w": 108,
+  "h": 225
+ },
+ "editor": {
+  "anchor_x": 0.458,
+  "w": 119,
+  "h": 229
+ },
+ "voice": {
+  "anchor_x": 0.445,
+  "w": 104,
+  "h": 238
+ },
+ "reviewer": {
+  "anchor_x": 0.561,
+  "w": 99,
+  "h": 229
+ },
+ "publisher": {
+  "anchor_x": 0.493,
+  "w": 142,
+  "h": 145,
+  "bust": true,
+  "face": [
+   0.45,
+   0.3,
+   0.46
+  ]
+ }
+}

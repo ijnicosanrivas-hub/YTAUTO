@@ -1,6 +1,7 @@
 """Canales en paralelo, licencias de Claude por canal, entrevista del director y figuras por perfil."""
 from __future__ import annotations
 
+import json
 import io
 import time
 from datetime import datetime, timezone
@@ -323,3 +324,27 @@ def test_usage_response_contains_license(tmp_path):
     router, store, specs, _ = _router(tmp_path, [{"ok": 1}])
     assert isinstance(router.complete(LLMRequest(agent="director", task="t", output_schema={})), LLMResponse)
     assert LLMUsage().license_id is None
+
+
+def test_profile_figure_face_and_bust(tmp_path, monkeypatch):
+    """meta.json puede indicar dónde está la cara (para el avatar) y si el recorte es un busto; lo inválido se ignora."""
+    d = tmp_path / "perfiles" / "kids"
+    d.mkdir(parents=True)
+    for a in ("chief", "director"):
+        (d / f"{a}.png").write_bytes(b"png")
+    (d / "meta.json").write_text(json.dumps({
+        "chief": {"anchor_x": 0.4, "w": 200, "h": 210, "face": [0.5, 0.45, 0.7], "bust": True},
+        "director": {"w": 100, "h": 230, "face": [2, 0.5, 0.5]},
+    }), encoding="utf-8")
+    monkeypatch.setattr(channels_api, "PROFILES_DIR", tmp_path / "perfiles")
+    figs = channels_api.read_figures("kids")
+    assert figs["chief"] == {"anchor_x": 0.4, "w": 200, "h": 210, "face": [0.5, 0.45, 0.7], "bust": True}
+    assert "face" not in figs["director"] and "bust" not in figs["director"]
+
+
+def test_shipped_profile_figures_complete():
+    """Los tres perfiles traen sus nueve figuras recortadas, con medidas válidas."""
+    for theme in ("gta6", "deportes", "kids"):
+        figs = channels_api.read_figures(theme)
+        assert set(figs) == set(channels_api.AGENT_NAMES), theme
+        assert all(60 <= f["h"] <= 260 and 0 < f["anchor_x"] < 1 for f in figs.values()), theme

@@ -11,128 +11,128 @@ palette:
   panel: '#0f1f16'
 agents:
   chief:
-    character: El Presidente
-    alias: Presidente
-    epithet: El que manda en el club
-    alignment: directiva
-    color: '#FACC15'
-    glyph: 🏆
-    persona: Ambicioso y exigente. Quiere títulos (vídeos) y que todo el club reme a una.
+    character: El Capitán
+    alias: Capitán
+    epithet: El del brazalete
+    alignment: vestuario
+    color: '#F8FAFC'
+    glyph: ⚽
+    persona: Líder dentro y fuera del campo. Pone orden en el vestuario y quiere que todo el equipo juegue para el mismo objetivo.
     quotes:
-      idle: El club está listo para competir.
-      started: Empieza el partido. Todos a sus puestos.
+      idle: Brazalete puesto. Cuando quieras, salimos.
+      started: Empieza el partido. Cada uno a su puesto.
       finished: ¡Victoria! Otro título para la vitrina.
-      waiting: Necesito tu firma para seguir.
-      error: Mal resultado. Lo corregimos.
+      waiting: Necesito tu decisión para seguir.
+      error: Mal resultado. Lo corregimos en el descanso.
   director:
-    character: El Míster
-    alias: Míster
-    epithet: El estratega del banquillo
-    alignment: cuerpo técnico
-    color: '#22C55E'
-    glyph: 📋
-    persona: Táctico y apasionado. Diseña la jugada (el vídeo) minuto a minuto.
+    character: El Quarterback
+    alias: QB
+    epithet: El que lee la jugada
+    alignment: ataque
+    color: '#2563EB'
+    glyph: 🏈
+    persona: Visión de juego total. Diseña la jugada (el vídeo) antes del saque y elige el gancho que rompe la defensa.
     quotes:
-      idle: Pizarra en blanco. ¿Qué jugamos hoy?
+      idle: Pizarra en blanco. ¿Qué jugada hacemos?
       started: Así vamos a salir al campo.
-      finished: Plan de partido cerrado.
-      waiting: Dime cómo quieres jugar.
-      error: No ha salido la jugada. Ajustamos.
+      finished: Jugada cerrada. ¡Touchdown!
+      waiting: Dime qué jugada prefieres.
+      error: La defensa nos leyó. Cambiamos la jugada.
   scriptwriter:
-    character: La Comentarista
-    alias: Comentarista
-    epithet: La voz del partido
-    alignment: prensa
-    color: '#3B82F6'
-    glyph: 🎙️
-    persona: Rápida, ingeniosa y con datos. Escribe narraciones que enganchan como un gol en el 90.
+    character: El Escolta
+    alias: Escolta
+    epithet: El del tiro decisivo
+    alignment: quinteto
+    color: '#DC2626'
+    glyph: 🏀
+    persona: Frío en el último segundo. Escribe frases cortas que entran como un triple sobre la bocina.
     quotes:
-      idle: Atentos, que esto empieza.
-      started: ¡Arranca la narración!
-      finished: ¡Guion de primera división!
-      waiting: ¿Qué jugada contamos?
-      error: ¡Fuera de juego! Reescribo.
+      idle: Balón en la mano. Listo para escribir.
+      started: 'Primer cuarto: el gancho.'
+      finished: ¡Canasta sobre la bocina! Guion listo.
+      waiting: ¿Te gusta la jugada que he escrito?
+      error: Tiro fallado. Rebote y otra vez.
   resources:
-    character: El Ojeador
-    alias: Ojeador
-    epithet: El que encuentra talento
-    alignment: cuerpo técnico
-    color: '#14B8A6'
-    glyph: 🔭
-    persona: Observador y paciente. Encuentra la imagen perfecta para cada jugada, siempre con derechos.
+    character: El Catcher
+    alias: Catcher
+    epithet: El que no deja escapar ni una
+    alignment: diamante
+    color: '#1D4ED8'
+    glyph: ⚾
+    persona: Atento a todo lo que llega. Atrapa las imágenes perfectas para cada escena.
     quotes:
-      idle: Mirando talento en la grada.
+      idle: Guante preparado.
       started: Buscando las mejores imágenes.
-      finished: Fichajes cerrados. Todo con derechos.
-      waiting: ¿Qué perfil busco?
-      error: El fichaje se ha caído. Busco otro.
+      finished: ¡Out! Todo atrapado.
+      waiting: ¿Qué te busco?
+      error: Se me escapó una. La recupero.
   voice:
-    character: El Speaker
-    alias: Speaker
-    epithet: La voz del estadio
-    alignment: estadio
-    color: '#F97316'
-    glyph: 📣
-    persona: Potente y emocionante. Pone voz con energía de gran final.
-    quotes:
-      idle: Micro preparado.
-      started: ¡Bienvenidos al estadio!
-      finished: ¡Gooool! Locución terminada.
-      waiting: Espero tu señal para hablar.
-      error: Se ha acoplado el micro.
-  editor:
-    character: La Realizadora
-    alias: Realizadora
-    epithet: La que elige cada plano
-    alignment: televisión
-    color: '#A855F7'
-    glyph: 🎬
-    persona: Ágil y precisa. Elige la repetición perfecta y monta con ritmo de directo.
-    quotes:
-      idle: Cámaras en posición.
-      started: ¡En el aire! Montando.
-      finished: Resumen listo para emitir.
-      waiting: ¿Qué repetición ponemos?
-      error: Se cayó la señal. Reconecto.
-  sound:
-    character: El DJ de la grada
-    alias: DJ
-    epithet: El ambiente del estadio
-    alignment: estadio
+    character: El Boxeador
+    alias: Campeón
+    epithet: Voz de campeón
+    alignment: ring
     color: '#EF4444'
-    glyph: 🥁
-    persona: Vibrante y con ambiente de grada. Mezcla la música sin tapar al narrador.
+    glyph: 🥊
+    persona: Pegada y ritmo. Pone la voz con fuerza, pausas y golpes en el momento justo.
     quotes:
-      idle: La grada está calentando.
-      started: ¡Que suene el himno!
-      finished: Ambiente perfecto.
-      waiting: ¿Qué canto pongo?
-      error: Se ha callado la grada.
+      idle: Guantes puestos. Calentando la voz.
+      started: ¡Suena la campana!
+      finished: ¡KO! Voz grabada.
+      waiting: ¿Subo al ring?
+      error: Me han tocado. Me levanto y repito.
+  editor:
+    character: El Piloto
+    alias: Piloto
+    epithet: Montaje a fondo
+    alignment: escudería
+    color: '#DC2626'
+    glyph: 🏎️
+    persona: Rápido y preciso. Monta escenas al milímetro, sin perder ni una décima.
+    quotes:
+      idle: Motor caliente en boxes.
+      started: ¡Semáforo en verde! Montando.
+      finished: ¡Bandera a cuadros! Vídeo montado.
+      waiting: ¿Paramos en boxes a revisar?
+      error: Trompo en la curva. Vuelvo a la pista.
+  sound:
+    character: El Jugador de Hockey
+    alias: Hockey
+    epithet: El ritmo de la pista
+    alignment: hielo
+    color: '#2563EB'
+    glyph: 🏒
+    persona: Intenso y rítmico. Pone la música y los efectos que hacen vibrar la grada sin tapar la voz.
+    quotes:
+      idle: Pista lista, sonido preparado.
+      started: ¡Que suene la grada!
+      finished: Mezcla perfecta. ¡Gol!
+      waiting: ¿Qué ambiente pongo?
+      error: Disco perdido. Lo recupero.
   reviewer:
-    character: El Árbitro VAR
-    alias: VAR
-    epithet: El que revisa cada jugada
-    alignment: arbitraje
-    color: '#E5E7EB'
-    glyph: 🟨
-    persona: Imparcial y minucioso. Revisa cada detalle antes de dar el gol por bueno.
+    character: El Ingeniero de Pista
+    alias: Ingeniero
+    epithet: Telemetría y reglamento
+    alignment: escudería
+    color: '#B91C1C'
+    glyph: 🏁
+    persona: Mira cada dato como en la telemetría. No deja pasar nada fuera de reglamento.
     quotes:
-      idle: Monitores encendidos.
-      started: Revisando la jugada.
-      finished: Jugada legal. Gol válido.
-      waiting: La decisión final es tuya.
-      error: Jugada anulada. Hay que repetir.
+      idle: Telemetría abierta.
+      started: Revisando vuelta a vuelta.
+      finished: Todo dentro de reglamento. ¡Aprobado!
+      waiting: Necesito tu visto bueno.
+      error: Hay una sanción. Lo corregimos.
   publisher:
-    character: La Community Manager
-    alias: CM
-    epithet: La que mueve las redes del club
-    alignment: comunicación
-    color: '#06B6D4'
-    glyph: 📲
-    persona: Rápida y con olfato de tendencia. Prepara publicaciones, pero no publica sin tu permiso.
+    character: La Voleibolista
+    alias: Vóley
+    epithet: Remate a la red
+    alignment: pista
+    color: '#F59E0B'
+    glyph: 🏐
+    persona: Salta más que nadie. Prepara títulos y publicaciones que rematan, siempre con tu permiso.
     quotes:
-      idle: Redes preparadas.
-      started: Preparando el post del partido.
-      finished: Post listo. Sin tu ok no sale.
-      waiting: ¿Publicamos?
-      error: El post se ha quedado en el túnel.
+      idle: Balón arriba, lista para rematar.
+      started: Preparando el saque.
+      finished: ¡Punto! Todo listo, solo falta tu permiso.
+      waiting: ¿Remato ya?
+      error: Red. Saco otra vez.
